@@ -1,0 +1,13 @@
+{
+  // Модель генерации изображений (ProxyAPI). IMAGE_MODEL в окружении перекрывает model.
+  "model": "black-forest-labs/flux.2-klein-4b",
+  "fallback_model": "openai/gpt-image-2",
+  "quality": "low",
+  "size": "1024x1024",
+
+  // Стилевой суффикс, добавляемый к сцене куратора.
+  "style_suffix": "A quick, unfinished pencil sketch in a personal diary. Loose graphite contour lines, visible eraser marks, smudges, and sparse shading. Mostly an open line drawing, not a filled painting. The drawing should look like it was done in 5 minutes on textured sketchbook paper. Do NOT make it clean, polished, or digital-looking. Leave parts of the drawing unfinished, as if the artist was interrupted. No vibrant colors. At most a minimal and incomplete watercolor wash, faint and partial, never covering the whole sketch.",
+
+  // Если модель не принимает negative_prompt, тот же текст дописывается в конец промта.
+  "negative_prompt": "perfect lines, digital art, clean vector, polished, photorealistic, 3d render, smooth shading, vibrant colors, finished artwork, logo, watermark, heavy watercolor, full-page color wash, filled background"
+}
